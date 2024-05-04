@@ -1,0 +1,1 @@
+https://www.notion.so/study-game-7b4ed59085104d58af9c8aea7825dcec?pvs=4
