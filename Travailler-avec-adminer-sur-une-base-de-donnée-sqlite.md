@@ -11,12 +11,15 @@ Une fois que vous avez sync tout les fichiers du repo sur votre machine, suivez 
 
 ## 2. Accéder à adminer
 
-Avec le serveur PHP lancé, aller sur http://localhost/ebisu/adminer/sqlite.php?sqlite
+Avec le serveur PHP lancé, aller sur http://localhost/ebisu/adminer/sqlite.php?sqlite=&username=&db=ebisu.sqlite
 
 Le mot de passe est "root", il n'y a pas de username.
 
 ![image](https://github.com/thinkerers/Ebisu/assets/34781168/e0d35ad4-2d99-4d25-ba68-25232da1f3af)
 
 ## 3. Se connecter à la base de données de ebisu
+
+Dans l'input DB, écrire "ebisu.sqlite" (le fichier qui contient la bd de ebisu), puis cliquer sur le bouton Use.
+
 
 ![image](https://github.com/thinkerers/Ebisu/assets/34781168/5381e5e1-33ea-44da-bac1-f340bda41868)
