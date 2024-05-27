@@ -1,7 +1,8 @@
 Avantage de sqlite: contenu dans un seul fichier, donc pratique pour collaborer sur GitHub.
+Une fois que vous avez sync tout les fichiers du repo sur votre machine, suivez les étapes pour pouvoir utiliser adminer:
+
 
 ## 1. Ajouter l'extension SQLite3 au serveur PHP de Laragon
-
 
 ![image](https://github.com/thinkerers/Ebisu/assets/34781168/4b42a3f9-386d-48cf-8344-54a3e6d2f2ed)
 
@@ -9,4 +10,8 @@ Avantage de sqlite: contenu dans un seul fichier, donc pratique pour collaborer 
 
 ## 2. Accéder à adminer
 
-Avec le serveur PHP lancé, aller sur http://localhost/ebisu/adminer.php
+Avec le serveur PHP lancé, aller sur http://localhost/ebisu/adminer/sqlite.php
+
+Le mot de passe est "root". 
+
+A noter que les bases de données sqlite3 ne peuvent pas être encryptées (pas facilement en tout cas), donc on ne se sert de sqlite dans un premier temps uniquement pour faciliter le dev.
