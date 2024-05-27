@@ -23,3 +23,7 @@ Dans l'input DB, écrire "ebisu.sqlite" (le fichier qui contient la bd de ebisu)
 
 
 ![image](https://github.com/thinkerers/Ebisu/assets/34781168/5381e5e1-33ea-44da-bac1-f340bda41868)
+
+On arrive sur cette page:
+
+![image](https://github.com/thinkerers/Ebisu/assets/34781168/0538223c-497e-4889-bec8-22e9f86ad62a)
