@@ -1,6 +1,6 @@
 Avantage de sqlite: contenu dans un seul fichier, donc pratique pour collaborer sur GitHub.
 
-## 1. Ajouter l'extension sqlite au serveur PHP de Laragon
+## 1. Ajouter l'extension SQLite3 au serveur PHP de Laragon
 
 
 ![image](https://github.com/thinkerers/Ebisu/assets/34781168/4b42a3f9-386d-48cf-8344-54a3e6d2f2ed)
