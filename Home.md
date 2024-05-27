@@ -1,1 +1,1 @@
-Welcome to the scrumfishers wiki!
+Ce wiki documente le projet Ebisu.
