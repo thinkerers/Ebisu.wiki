@@ -10,7 +10,7 @@ Une fois que vous avez sync tout les fichiers du repo sur votre machine, suivez 
 
 ## 2. Accéder à adminer
 
-Avec le serveur PHP lancé, aller sur http://localhost/ebisu/adminer/sqlite.php
+Avec le serveur PHP lancé, aller sur http://localhost/ebisu/adminer/sqlite.php?sqlite
 
 Le mot de passe est "root", il n'y a pas de username.
 
