@@ -12,6 +12,9 @@ Une fois que vous avez sync tout les fichiers du repo sur votre machine, suivez 
 
 Avec le serveur PHP lancé, aller sur http://localhost/ebisu/adminer/sqlite.php
 
-Le mot de passe est "root", il n'y a pas de login.
+Le mot de passe est "root", il n'y a pas de username.
+
+![image](https://github.com/thinkerers/Ebisu/assets/34781168/e0d35ad4-2d99-4d25-ba68-25232da1f3af)
+
 
 A noter que les bases de données sqlite3 ne peuvent pas être encryptées (pas facilement en tout cas), donc on ne se sert de sqlite dans un premier temps uniquement pour faciliter le dev.
