@@ -12,4 +12,4 @@ CREATE TABLE child (
     FOREIGN KEY (parent_id) REFERENCES parent(id)
 );
 ```
-
+La [FAQ officielle](https://www.sqlite.org/faq.html#q11) de SQLite conseil de recréer une table et d'y copier les informations de l'ancienne s'il est nécessaire d'ajouter des contraintes. Il est possible de modifier le schema de la base de données pour accomplir le même résultat sans devoir créer de table, mais il faut prendre des précautions pour ne pas corrompre la base de donnée : https://stackoverflow.com/a/48016934
