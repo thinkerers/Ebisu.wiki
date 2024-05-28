@@ -1,3 +1,4 @@
+* https://openclassrooms.com/fr/courses/4670706-adoptez-une-architecture-mvc-en-php
 * https://dev.to/mvinhas/php-mvc-the-easy-way-4lpd
 * https://r.je/immutable-mvc-crud-application
 * https://bestpractices.thecodingmachine.com/php/organize_your_code.html
