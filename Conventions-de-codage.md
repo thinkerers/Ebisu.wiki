@@ -6,8 +6,8 @@
 
 ## [PSR-1](https://www.php-fig.org/psr/psr-1/)
 
-* Les fichiers **DOIVENT** utiliser uniquement les balises <?php et <?=
-* Les fichiers PHP **DOIVENT** uniquement utiliser le format UTF-8 sans BOM
+* Les fichiers **DOIVENT** utiliser uniquement les balises `<?php` et `<?=`
+* Les fichiers PHP **DOIVENT** uniquement utiliser le format `UTF-8` sans `BOM`
 * Les fichiers **DEVRAIENT** _soit_ déclarer les symbols (classes, fonctions, constantes, etc.) _ou_ causer des effets secondaires (p.e. générer une output, changer les paramètres .ini, etc.) mais ne DEVRAIT PAS faire les deux. Par effets secondaire on entend l'exécution de logique pas directement liée a la déclaration de classes, fonctions, constantes, simplement par le fait d'inclure le fichier.
 * Les namespaces et classes **DOIVENT** suivre les normes pour l'autoloading PSR-0,PSR-4 : chaque class doit être dans un fichier séparé, et dans un namespace d'au moins un niveau (nom vendeur de premier niveau). Exemple: 
 
@@ -20,8 +20,6 @@ class Foo
 {
 }
 ```
-
-
 
 * Les noms de classes **DOIVENT** être déclarées en `StudlyCaps` (aussi appelé `PascalCase`)
 * Les constantes de classe **DOIVENT** être déclarées en majuscule avec un séparateur underscore (`_`)
@@ -40,6 +38,11 @@ class Foo
 ```
 
 * Les noms de méthode **DOIVENT** être déclarées en `camelCase()`
+
+## [PSR-12](https://www.php-fig.org/psr/psr-12/)
+
+* Tout les fichiers PHP **DOIVENT** utiliser le caractère UNIX LF (linefeed) en fin de fichier
+* 
 
 ## Généralités
 
