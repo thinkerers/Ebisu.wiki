@@ -53,7 +53,7 @@ class Foo
 }
 ```
 
-* Les noms de méthode DOIVENT être déclarées en `camelCase()`
+* Les noms de méthode **DOIVENT** être déclarées en `camelCase()`
 
 
 
