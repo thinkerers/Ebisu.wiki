@@ -1,4 +1,4 @@
-Quelques notes concernant SQlite3.
+Quelques notes concernant SQLite3.
 
 ## Ajouter une contrainte après création
 
