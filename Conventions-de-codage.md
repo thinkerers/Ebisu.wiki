@@ -41,8 +41,27 @@ class Foo
 
 ## [PSR-12](https://www.php-fig.org/psr/psr-12/)
 
-* Tout les fichiers PHP **DOIVENT** utiliser le caractère UNIX LF (linefeed) en fin de fichier
-* 
+* Tout les fichiers PHP **DOIVENT** finir avec le caractère UNIX LF (linefeed) en dernière ligne de code
+* Le tag `?>` DOIT être omis des fichiers contenant uniquement du PHP
+* Les lignes de codes **DEVRAIENT** être de 80 à 120 caractères max
+* Il ne **DOIT PAS** y avoir d'espaces blancs en fin de ligne
+* Des lignes vides **PEUVENT** être ajoutées pour améliorer la lisibilité et pour rassembler les blocs de codes liés
+* Le code **DOIT** utiliser 4 espaces par niveau d'indentation, et **NE DOIT PAS** utiliser de tabs
+* Tout les mots clés et types PHP **DOIVENT** être en minuscule, et sous la forme raccourcie (par exemple `bool` au lieu de `boolean`, `int` au lieu de `integer`, etc.)
+
+
+Les blocs de code dans l'entête d'un fichier PHP, si présent, DOIVENT être séparés par une ligne vide, et ne DOIVENT PAS contenir de lignes vide. Chaque bloc DOIVENT être dans l'ordre suivant (en omettant les blocs non requis):
+
+* Premier tag d'ouverture `<?php` sur sa propre ligne
+* dockblock pour le fichier lui-même
+* un ou plusieurs declare statement
+* namespace du fichier
+* un ou plusieurs `use` import statement pour les classes, fonctions, constantes. Ne DOIT JAMAIS commencer avec un `\` car l'import doit toujours être qualifié.
+* reste du code
+
+Si un fichier mélange de l'HTML et du PHP, l'entête de PHP DOIT être en premier.
+
+Il ne FAUT PAS utiliser de namespaces composés avec une profondeur de plus de deux niveaux.
 
 ## Généralités
 
