@@ -52,34 +52,51 @@ class Foo
 
 Les blocs de code dans l'entête d'un fichier PHP, si présent, DOIVENT être séparés par une ligne vide, et ne DOIVENT PAS contenir de lignes vide. Chaque bloc DOIVENT être dans l'ordre suivant (en omettant les blocs non requis):
 
-* Premier tag d'ouverture `<?php` sur sa propre ligne
+* Premier tag d'ouverture `<?php` sur sa propre ligne ([sauf si le fichier est mixé](https://www.php-fig.org/psr/psr-12/#:~:text=the%20declaration%20MUST%20be%20on%20the%20first%20line%20of%20the%20file%20and%20include%20an%20opening%20PHP%20tag), alors on peut aussi ajouter une déclaration de type strict le cas échéant sur cette ligne)
 * dockblock pour le fichier lui-même
 * un ou plusieurs declare statement
 * namespace du fichier
 * un ou plusieurs `use` import statement pour les classes, fonctions, constantes. Ne DOIT JAMAIS commencer avec un `\` car l'import doit toujours être qualifié.
 * reste du code
 
-Si un fichier mélange de l'HTML et du PHP, l'entête de PHP DOIT être en premier.
+* Si un fichier mélange de l'HTML et du PHP, l'entête de PHP DOIT être en premier.
 
-Il ne FAUT PAS utiliser de namespaces composés avec une profondeur de plus de deux niveaux, exemple:
+* Il ne FAUT PAS utiliser de namespaces composés avec une profondeur de plus de deux niveaux, exemple:
 
-| Autorisé            | Pas autorisé                 |
-|-------------------|------------------------------|
-| ```php
+Autorisé :
+
+```php
+<?php
+
 use Vendor\Package\SomeNamespace\{
     SubnamespaceOne\ClassA,
     SubnamespaceOne\ClassB,
     SubnamespaceTwo\ClassY,
     ClassZ,
 };
-`                 | `php
+```
+
+Pas autorisé :
+
+```php
+<?php
+
 use Vendor\Package\SomeNamespace\{
     SubnamespaceOne\AnotherNamespace\ClassA,
     SubnamespaceOne\ClassB,
     ClassZ,
 };
-```                 |
+```
 
+* Les statements declare ne DOIVENT PAS contenir d'espaces et DOIVENT être exactement `declare(strict_types=1)` (avec un `;` de fin optionnel). On PEUT aussi l'écrire en bloc, de cette façon:
+
+```php
+declare(ticks=1) {
+    // some code
+}
+```
+
+Voir https://www.php-fig.org/psr/psr-12/#4-classes-properties-and-methods pour la suite
 
 ## Généralités
 
