@@ -63,26 +63,23 @@ Si un fichier mélange de l'HTML et du PHP, l'entête de PHP DOIT être en premi
 
 Il ne FAUT PAS utiliser de namespaces composés avec une profondeur de plus de deux niveaux, exemple:
 
-| Autorisé | Pas autorisé |
-|---|---|
+| Autorisé            | Pas autorisé                 |
+|-------------------|------------------------------|
 | ```php
-<?php
-
 use Vendor\Package\SomeNamespace\{
     SubnamespaceOne\ClassA,
     SubnamespaceOne\ClassB,
     SubnamespaceTwo\ClassY,
     ClassZ,
 };
-``` | ```php
-<?php
-
+`                 | `php
 use Vendor\Package\SomeNamespace\{
     SubnamespaceOne\AnotherNamespace\ClassA,
     SubnamespaceOne\ClassB,
     ClassZ,
 };
-``` |
+```                 |
+
 
 ## Généralités
 
