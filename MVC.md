@@ -2,3 +2,4 @@
 * https://r.je/immutable-mvc-crud-application
 * https://bestpractices.thecodingmachine.com/php/organize_your_code.html
 * https://www.yiiframework.com/doc/guide/1.1/en/basics.best-practices
+* https://www.linkedin.com/pulse/demystifying-php-mvc-comprehensive-guide-andrei-simion-zgxze/
