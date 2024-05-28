@@ -7,6 +7,7 @@
 * .. et le JS: https://google.github.io/styleguide/jsguide.html
 
 * [Utiliser le terme statement](https://openclassrooms.com/fr/courses/4670706-adoptez-une-architecture-mvc-en-php/7847735-isolez-laffichage-du-traitement-php#/id/video_Player_1) pour récupérer le résultat d'une requête SQL
+* Utiliser [require au lieu de include](https://openclassrooms.com/fr/courses/4670706-adoptez-une-architecture-mvc-en-php/7847735-isolez-laffichage-du-traitement-php#/id/r-7847704) pour les fichiers absolument nécessaires au bon fonctionnement de la page
 * [Omettre la balise fermante php](https://openclassrooms.com/fr/courses/4670706-adoptez-une-architecture-mvc-en-php/7847877-soignez-la-cosmetique-du-code#/id/r-7847817)
 
 
